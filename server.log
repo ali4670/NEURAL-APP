@@ -1,0 +1,9 @@
+◇ injecting env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+--- Environment Validation ---
+✅ GROQ_API_KEY is set
+✅ VITE_SUPABASE_URL is set
+✅ VITE_SUPABASE_ANON_KEY is set
+✅ OPENAI_API_KEY is set
+✅ SUPABASE_SERVICE_ROLE_KEY is set
+⚠️  Missing optional env var: MONGO_URI (RAG features will be disabled)
+--- Validation Passed ---

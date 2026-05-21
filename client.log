@@ -1,0 +1,10 @@
+
+> vite-react-typescript-starter@0.0.0 client
+> vite --port 5173 --host 0.0.0.0
+
+Port 5173 is in use, trying another one...
+
+  VITE v5.4.21  ready in 980 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: http://172.21.38.41:5174/

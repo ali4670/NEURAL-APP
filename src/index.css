@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 10% 98%;
+    --foreground: 240 10% 3.9%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Modern Glass Effect - Cleaner, less noise */
+  .glass-panel {
+    @apply backdrop-blur-2xl bg-white/70 dark:bg-black/40 border border-white/20 dark:border-white/10 shadow-2xl;
+    background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.05), transparent);
+  }
+
+  .glass-card {
+    @apply backdrop-blur-xl bg-white/50 dark:bg-[#121214]/60 border border-white/20 dark:border-white/5 shadow-xl transition-all duration-500;
+    background-image: radial-gradient(at top left, rgba(255, 255, 255, 0.05), transparent);
+  }
+  
+  .glass-pill {
+    @apply backdrop-blur-xl bg-white/80 dark:bg-black/60 border border-black/5 dark:border-white/10 rounded-full shadow-lg;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold transition-all shadow-lg shadow-blue-500/20 active:scale-95;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+  }
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .transform-style-3d {
+    transform-style: preserve-3d;
+  }
+}
+
+body {
+  @apply transition-colors duration-500 font-sans antialiased text-slate-900 dark:text-white selection:bg-blue-500/30;
+  background-color: #050505;
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.15), transparent 40%),
+    radial-gradient(circle at 0% 50%, rgba(139, 92, 246, 0.1), transparent 40%);
+  background-attachment: fixed;
+}
+
+/* Custom Scrollbar - Refined */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { @apply bg-transparent; }
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-white/10 rounded-full hover:bg-slate-400 dark:hover:bg-white/20 transition-colors;
+}
+
