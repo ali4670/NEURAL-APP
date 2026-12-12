@@ -1,5 +1,7 @@
 # NEURAL-APP (AI Assistant / Student Project)
 
+![Project banner](./assets/banner.svg)
+
 An AI assistant web project (frontend + backend) built as an experimental/product prototype.
 
 ## Status
