@@ -1,34 +1,35 @@
-|⚡ Quick Start (Copy & Paste to Terminal)
-To install all dependencies (Frontend + Backend) and start the AI Smart Assistant immediately, run this single command in your project root:
+# NEURAL-APP (AI Assistant / Student Project)
 
-Bash
-npm install && cd server && npm install && cd .. && npx concurrently "npm run dev" "node server/index.js"
-🛠️ Manual Terminal Commands
-If you prefer to control the AI Smart Assistant components separately, use these commands:
+An AI assistant web project (frontend + backend) built as an experimental/product prototype.
 
-1. First Time Setup
-Run this once to download all necessary AI and UI packages:
+## Status
+**Prototype / in-progress.** This repo contains working project files and assets, but it still needs a full setup guide and architecture documentation.
 
-Bash
-# Setup the whole project
-npm run setup
-2. Launch the AI Backend
-This starts the Gemini 1.5 Flash engine:
+## What’s in this repo
+- Frontend app (Vite/React-style structure)
+- `Backend/` folder
+- Project notes/media assets (`PR.txt`, `GEMINI.md`, demo/reference files)
 
-Bash
-cd server
-node server.js
-3. Launch the Assistant UI
-Open a new terminal window and run:
+## Tech Stack (observed)
+- JavaScript/Node.js
+- Vite
+- ESLint
+- Backend service (see `Backend/`)
 
-Bash
+## Quick Start (local)
+```bash
+npm install
 npm run dev
-🧪 Requirements Check
-Before running the commands above, ensure your terminal has access to:
+```
 
-Node.js (v18 or higher)
+> If the backend requires separate setup, run it from the `Backend/` folder and configure any required environment variables.
 
-NPM (v9 or higher)
+## TODO (recommended)
+- Add a clear project description (what problem it solves)
+- Add screenshots/GIF demo
+- Document backend setup and environment variables
+- Document API endpoints and AI model/provider used
+- Add deployment link
 
-Valid API Keys (Stored in your .env files)
-# sssss
+## Portfolio note
+This repository is kept as a project prototype. For a cleaner CV, pair it with a short demo video and a finalized README.
